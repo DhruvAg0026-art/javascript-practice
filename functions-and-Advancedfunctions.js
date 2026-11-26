@@ -1,4 +1,4 @@
-1. /*
+1; /*
 Function kya hota hai?
 Maan le tujhe 10 baar do numbers ka sum calculate karna hai.
 
@@ -95,7 +95,7 @@ const square = (n) => {
 console.log(square(5));
 console.log(squareNormal(5));
 
-const squareShort = n => n * n;
+const squareShort = (n) => n * n;
 console.log(squareShort(5));
 
 const addArrow = (a, b) => a + b;
